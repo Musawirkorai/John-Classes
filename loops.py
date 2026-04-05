@@ -37,3 +37,15 @@ while True:
       print(num , "x", i , "=" , num*i)
 
    print()
+
+
+correct_password = "1234"
+entered_password = ""
+
+while entered_password != correct_password:
+    entered_password = input("Enter password: ")
+    
+    if entered_password != correct_password:
+        print("Wrong password, try again!")
+
+print("Access Granted")
